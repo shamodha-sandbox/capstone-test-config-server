@@ -5,11 +5,14 @@ spring:
   cloud:
     config:
       server:
-        native:
-          search-locations:
-            - classpath:/configurations
-            - classpath:/configurations/platform
-            - classpath:/configurations/services
+        git:
+          uri: https://github.com/shamodha-sandbox/capstone-test-config.git
+          search-paths: platform,services
+#        native:
+#          search-locations:
+#            - classpath:/configurations
+#            - classpath:/configurations/platform
+#            - classpath:/configurations/services
 
 server:
   port: 9000
